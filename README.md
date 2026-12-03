@@ -104,4 +104,26 @@ Todo agente o colaborador debe:
 
 ---
 
+## Aplicación y autenticación
+
+La primera implementación de interfaz usa React, TypeScript y Vite para materializar el diseño creado en MagicPath. Esta elección permite ejecutar la interfaz; no aprueba automáticamente el resto de decisiones técnicas que siguen pendientes en Notion.
+
+- [Guía de autenticación](docs/AUTHENTICATION.md)
+- Paleta aprobada: negro profundo `#101114`, grafito `#24262B`, naranja `#F07825`, acero `#A7ADB7` y plata `#E5E7EB`.
+- Pantalla responsive con robot metálico CSS.
+- Supabase Auth preparado para email/contraseña y OAuth Google, Facebook y GitHub.
+
+Para ejecutar localmente:
+
+```bash
+npm install
+cp .env.example .env.local
+# Completa las variables de Supabase en .env.local
+npm run dev
+```
+
+**Estado de esta entrega:** rama `feat/authentication-foundation`, PR abierto hacia `main`. La autenticación requiere credenciales y configuración de Supabase. No declarar el build verificado hasta ejecutar `npm run typecheck` y `npm run build`.
+
+---
+
 **Documento vivo:** este README resume las reglas operativas. Notion conserva la especificación completa, el roadmap y el registro de decisiones. Cuando una regla cambie, actualizar primero la fuente de verdad y después reflejar el cambio aquí.
